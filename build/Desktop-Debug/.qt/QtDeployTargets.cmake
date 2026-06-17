@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appmessenger_FILE /home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/appmessenger)
+set(__QT_DEPLOY_TARGET_appmessenger_TYPE EXECUTABLE)

@@ -1,0 +1,6 @@
+module messenger
+typeinfo appmessenger.qmltypes
+prefer :/qt/qml/messenger/
+Main 1.0 Main.qml
+MessageDelegate 1.0 MessageDelegate.qml
+

@@ -1,0 +1,2 @@
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/appmessenger_autogen/include/../EWIEGA46WW/moc_MessengerBackend.cpp.json
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/appmessenger_autogen/include/../EWIEGA46WW/moc_NetworkManager.cpp.json

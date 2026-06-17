@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/messenger">/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/messenger</file>
+
+  </qresource>
+</RCC>

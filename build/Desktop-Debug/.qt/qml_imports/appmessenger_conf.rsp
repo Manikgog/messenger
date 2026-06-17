@@ -1,0 +1,15 @@
+-rootPath
+/home/mak/test_projects/Messenger/messenger
+-cmake-output
+-output-file
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/qml_imports/appmessenger_conf.cmake
+-importPath
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/messenger
+-importPath
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/qmake_messenger.qrc
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/appmessenger_raw_qml_0.qrc
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/qml_resources.qrc

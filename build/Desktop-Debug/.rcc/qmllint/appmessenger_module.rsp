@@ -1,0 +1,12 @@
+-I
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug
+-I
+/usr/lib/x86_64-linux-gnu/qt6/qml
+--resource
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/qmake_messenger.qrc
+--resource
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/appmessenger_raw_qml_0.qrc
+--resource
+/home/mak/test_projects/Messenger/messenger/build/Desktop-Debug/.qt/rcc/qml_resources.qrc
+--module
+messenger

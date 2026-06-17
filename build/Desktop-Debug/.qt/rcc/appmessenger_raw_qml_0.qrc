@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/messenger/">
+    <file alias="Main.qml">/home/mak/test_projects/Messenger/messenger/Main.qml</file>
+    <file alias="MessageDelegate.qml">/home/mak/test_projects/Messenger/messenger/MessageDelegate.qml</file>
+  </qresource>
+</RCC>
+
